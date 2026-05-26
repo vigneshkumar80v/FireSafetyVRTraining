@@ -1,0 +1,5 @@
+E:/unity/FireSafetyVRTraining/.utmp/RelWithDebInfo/zo1k5h5v/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/unity/FireSafetyVRTraining/.utmp/RelWithDebInfo/zo1k5h5v/arm64-v8a/CMakeFiles/rebuild_cache.dir
+E:/unity/FireSafetyVRTraining/.utmp/RelWithDebInfo/zo1k5h5v/arm64-v8a/GameActivity/CMakeFiles/game.dir
+E:/unity/FireSafetyVRTraining/.utmp/RelWithDebInfo/zo1k5h5v/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+E:/unity/FireSafetyVRTraining/.utmp/RelWithDebInfo/zo1k5h5v/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

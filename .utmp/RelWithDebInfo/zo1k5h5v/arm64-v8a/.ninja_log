@@ -1,0 +1,10 @@
+# ninja log v5
+35	2848	8014898081942686	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	d4163c668841b739
+66	2867	8014898081952798	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e54cc7eab027908e
+13	2897	8014898082629956	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e3bc31618a2bebab
+104	2926	8014898083027093	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	94c05a1d60e7cf54
+23	2980	8014898083571567	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	abee37f40f8091b8
+87	3325	8014898087055255	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	492e175628a33bca
+48	3335	8014898087126238	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	d7f2c8b647c3b83a
+1	3504	8014898088820801	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	2fb229ee6b83ce77
+3504	3686	8014898090690040	E:/unity/FireSafetyVRTraining/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/zo1k5h5v/obj/arm64-v8a/libgame.so	6637fd4e03aaf84d
